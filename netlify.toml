@@ -1,0 +1,4 @@
+[build]
+  # The site's static files live in public/. Publish that folder as the site root
+  # so index.html is served at "/" instead of "/public/index.html".
+  publish = "public"
