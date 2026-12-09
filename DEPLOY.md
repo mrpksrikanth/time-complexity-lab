@@ -1,0 +1,1 @@
+Upload the contents of public/ to your HTTPS static host. Open index.html. The completed test downloads as UTF-8 plain text.
